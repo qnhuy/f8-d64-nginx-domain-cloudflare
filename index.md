@@ -1,6 +1,6 @@
-VPS IP: 103.118.29.22
+VPS IP: 103.195.239.178
 
 Domain with Cloudflare: huynqww.site
 
-Domain without Cloudflare: sub.huynq.site
+Domain without Cloudflare: sub.huynqww.site
 
